@@ -3,7 +3,7 @@
 This wiki is also a work in progress, but should help you find your way on the project and on how to use it.
 
 ### Utilisation guide
-_Here will be the utilisation pages links_
+[How to use ArduiNode](https://github.com/EtienneDx/ArduiNode/wiki/How-to-use-ArduiNode)
 
 ### Developper guide
 _Here will be the developping pages links_
