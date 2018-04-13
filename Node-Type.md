@@ -1,5 +1,7 @@
 ## Node Type
-This page will list the different components of a Node Type object, and how to create them.
+This page will list the different components of a Node Type object.
+
+You can create some by using the 'NodeTypeCreator.html' file, or by hand. Node Types should be kept in arrays, in the arduinode/src/Types/Nodes folder. This folder is also a good source of examples.
 
 #### Structure
 Here is how the flow type is defined : 
