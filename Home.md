@@ -6,4 +6,4 @@ This wiki is also a work in progress, but should help you find your way on the p
 [How to use ArduiNode](https://github.com/EtienneDx/ArduiNode/wiki/How-to-use-ArduiNode)
 
 ### Developper guide
-_Here will be the developping pages links_
+[Node Type](https://github.com/EtienneDx/ArduiNode/wiki/Node-Type) - A guide to the creation of node types
