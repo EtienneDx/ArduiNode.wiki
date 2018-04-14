@@ -21,3 +21,7 @@ You sometimes need to delete a previously made connection or need to remove a no
 
 #### Generating the code
 You can generate the code by pressing the 'Generate code' button on the top left of the screen. Your code will then be logged into your browser's console, that you can usually access by pressing 'Ctrl+Shift+J' on windows and linux or 'Command+Options+J' on mac. If the code isn't there, press the button again.
+
+### Example
+Here's what a typical sketch would look like : 
+![blink_program](https://github.com/EtienneDx/ArduiNode/blob/master/Captures/Working%20Blink.png)
