@@ -50,7 +50,7 @@ Replaced by the value, if the value isn't an object
 Replaced by value.something (if the value is an object, see valueFormat)
 
 #### Value Format
-This simply state the format of the default value, it is either a string, and the value won't be an object, or it can be an object of string, and the value will have 'subvalues'. Again, it may be easier to take a look at some examples.
+This simply state the format of the default value, it is either a string, and the value won't be an object, or it can be an object of string, and the value will have 'subvalues'. Again, it may be easier to take a look at some examples. It can also take an array of string, to allow it to have any of those value (dropdown in details menu)
 
 Here's what a simple value would look like : 
 
@@ -66,11 +66,11 @@ And here's what a more complex value would look like :
 
     valueFormat : {
         someSubValue : "int",
-        another : "bool",
+        another : ["One Value", "Another Value"],
     },
     defaultValue : {
         someSubValue : 2,
-        another : false,
+        another : "One Value",
     }
 
 #### Example : Pin variable
