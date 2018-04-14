@@ -40,7 +40,9 @@ Inputs and outputs are objects used to represent the node connectors. They are c
 - type : The type of the connector, it should fit a VarType name.
 - name : The name of the connector, you can't have multiple connectors of the same type - input or output - have the same name.
 
-For outputs, there is also a 'becomes' field. This field is used in nodes that require execution but also return one or multiple values. It is used with the global vars.
+If your NodeType requires execution, you need, for the time being, to specify the executables inputs / outputs.
+
+For outputs, there is also an optionnal 'becomes' field. This field is used in nodes that require execution but also return one or multiple values. It is used with the global vars.
 
 #### Global Vars
 This feature may not be needed, but may be, so I'll leave it for the time being. Basically, it allows the creation of global vars for the nodes that require executions, but also return one or multiple values. It is formatted as an array of objects with two fields each:
