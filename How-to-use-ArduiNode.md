@@ -20,7 +20,7 @@ Each nodes have different connectors on them, of two main different types :
 You sometimes need to delete a previously made connection or need to remove a node from the sketch. To do so, just click on the connectors with the 'Alt' key pressed to remove a connection, or on a node to delete it.
 
 #### Generating the code
-You can generate the code by pressing the 'Generate code' button on the top left of the screen. Your code will then be logged into your browser's console, that you can usually access by pressing 'Ctrl+Shift+J' on windows and linux or 'Command+Options+J' on mac. If the code isn't there, press the button again.
+You can generate the code by pressing the 'Generate code' button on the top left of the screen. Your code will then be displayed in the middle of the screen, and you should be able to copy it, either using the button, either by hand.
 
 ### Example
 Here's what a typical sketch would look like : 
